@@ -58,23 +58,23 @@
 
 \bigskip
 \begin{abstract}
-Multi-arm multi-stage trials, bandits and digital twins collect data
-adaptively. We test whether a simulator reproduces such a system with
-e-processes, which allow optional stopping. A score learned by classifying real
-against simulated outcomes becomes an exact bet when normalised over $M$ fresh
-simulations. Under adaptive allocation, validity follows from exchangeability
-if the simulator is run under the action taken and from the current state.
-This conditioning is necessary: a simulator that ignores the action makes the
-expected bet tend to $1+\chi^2$, and the wealth grows exponentially under the
-null. The actions also add power: in an audit of a language-model API,
-choosing the prompts adaptively saves every score up to 61\% of the queries.
-The growth rate of any score splits into a simulation cost, $M/(M+1)$ for local
-alternatives, and a learning cost, $\KL(Q\|\tilde T)$, with $\tilde T$ the
-score's forecast. The bet is a likelihood in the score's parameter, so Bayesian
-updating is exact: posterior-predictive bets stay pathwise within $d\log t$ of
-the best score in hindsight. In a multi-arm multi-stage trial of insulin
-dosing, the monitor controls false alarms and identifies the failing arms;
-monitors that ignore the allocation or the participants' history do not.
+Adaptive designs, from multi-arm multi-stage trials to bandits and digital
+twins, choose what to observe next from what has been seen, and their models
+are often simulators without a tractable likelihood. We test whether such a
+system still behaves like its simulator, with e-processes that allow monitoring
+after every observation. The test bets on each real outcome against $M$ fresh
+simulations: any score, such as a classifier of real against simulated
+outcomes, becomes an exact bet once normalised over them. Validity holds for
+every allocation rule if the simulator is run under the action taken and from
+the current state, and can fail otherwise: an action-ignoring simulator makes
+the expected bet tend to $1+\chi^2$. Power is governed by how well the score
+forecasts reality; $M$ simulations keep a fraction $M/(M+1)$ of the growth for
+local alternatives. Treating the bet as a likelihood gives exact Bayesian
+updating of the score, within $d\log t$ of the best score in hindsight,
+pathwise. Choosing the actions adaptively adds power: in an audit of a
+language-model API, adaptive prompts cut the queries needed by up to 61\%. In
+an in-silico trial of insulin-dosing strategies, the test identifies the arms
+on which the simulator fails.
 \end{abstract}
 
 \noindent%
