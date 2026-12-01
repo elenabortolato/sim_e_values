@@ -10,7 +10,7 @@ The tests are Monte Carlo e-processes. A score learned by classifying real again
 
 Two related preprints appeared while the manuscript was in preparation (Forré and Brenner, arXiv:2610.08210; Cortinovis, Battaglia and Caron, arXiv:2610.13855). Both use the normalised bet for independent data; the manuscript cites them, attributes to them the results they share with it, and compares with both methods empirically.
 
-The manuscript is 35 pages in the required format, with proofs and further results in the anonymised supplement; code and data reproducing every table and figure will be provided with the Author Contributions Checklist if the paper is invited for revision. The manuscript is not under consideration elsewhere, and a preprint is available on arXiv ([arXiv identifier]). I have no competing interests to declare.
+The manuscript is 35 pages in the required format, with proofs and further results in the anonymised supplement; code and data reproducing every table and figure will be provided with the Author Contributions Checklist if the paper is invited for revision. The manuscript is not under consideration elsewhere, and a preprint is available on arXiv. I have no competing interests to declare.
 
 Yours sincerely,
 
