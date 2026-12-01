@@ -704,7 +704,7 @@ fluctuations. Our scores, learned from real against simulated outcomes, have
 power 0.73 to 0.87 on the drift and 1.00 on the bandit.
 
 Our network is trained as a binary classifier of joint against shuffled pairs
-(NRE-A), whereas SLICE uses the contrastive estimator NRE-C. Both estimate
+(NRE-A), whereas SLICE uses the contrastive estimator NRE-C \citep{miller2022contrastive}. Both estimate
 $\log p_\theta(y)/m(y)$, NRE-C up to a function of $y$ alone, which cancels in
 the score. The choice can affect the power inside the family, where our network
 is already close to the exact ratio (67 against 69 steps on the drift, 35
@@ -1344,7 +1344,7 @@ test the twin under the allocation fixed by the trial. Among sequential tests
 that bet with a learned predictor, Model-X tests of conditional independence
 \citep{shaer2023modelx} use the same mechanism with $M = 1$, drawing a dummy
 covariate from its known law; two-sample tests
-\citep{podkopaev2023sequential,shekhar2023nonparametric}, kernelised Stein
+\citep{lheritier2018sequential,podkopaev2023sequential,shekhar2023nonparametric,pandeva2024evaluating,pandeva2024deep}, kernelised Stein
 discrepancy tests \citep{martinez2025sequential} and conformal test
 martingales \citep{vovk2003testing,vovk2021testing,prinster2025watch} address
 other nulls: two streams compared with each other, a model whose score

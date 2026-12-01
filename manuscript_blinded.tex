@@ -37,8 +37,7 @@
 {
   \title{\bf Betting against the simulator:\\
   Monte Carlo e-processes under adaptive actions}
-  % Funding, if any, goes in a \thanks{...} after the name.
-  \author{Elena Bortolato\\
+  \author{Elena Bortolato\thanks{No funding was obtained for this work.}\\
     CUNEF Universidad, Madrid, Spain}
   \date{}
   \maketitle
@@ -1127,8 +1126,7 @@ $\KL(Q\|P_{\theta_0}) - \KL(Q\|P_{\theta^*})$, which is zero when
 $\theta^* = \theta_0$, however large the departure. Both out-of-family
 alternatives are of this kind, whereas our features contain $x_1^2$ and the
 squared outcome of each arm, so a change of scale moves the tilted null towards
-$Q$. Details, and the choice between the NRE-A and NRE-C estimators
-\citep{miller2022contrastive}, are in the Supplement.
+$Q$ (details in the Supplement).
 \end{remark}
 
 \subsection{Auditing a language-model API with adaptively chosen prompts}\label{sec:exp-llm}
@@ -1183,18 +1181,14 @@ same for all prompts, and estimates $\theta$. The score fitted in advance and SL
 \spacingset{1}
 \centering
 \caption{Auditing a language-model API (Section~\ref{sec:exp-llm}): median
-number of queries to an alarm (fewest in bold), rounded to an integer, over
-the runs that reject within 400 queries, with the power when below one;
-``never'': no run rejects. Routing: ``all'', the substitute answers 30\% of
-all queries (the sharpened $P$ answers every query); ``two'', it answers 50\%
-of the colour and number queries only. SLICE and the score fitted in advance
-are given replies of the 4-bit substitute; the refitted score and ours are
-given none. False alarms: rejections of the true null within 400 queries
-(Monte Carlo standard error about 1.1\%); a twin that answers a random prompt
-raises a false alarm in every run. $^\ddagger$Average of the wealths of ours
-(logistic) and of the score fitted in advance. $^*$For the exact posterior;
-the one-step Gaussian update used here is covered by
-Proposition~\ref{prop:approx}.}
+number of queries to an alarm (fewest in bold) over the runs that reject within
+400 queries, with the power when below one; ``never'': no run rejects.
+Routing: ``all'', the substitute answers 30\% of all queries (the sharpened $P$
+every query); ``two'', 50\% of the colour and number queries. False alarms:
+rejections of the true null within 400 queries (Monte Carlo standard error
+about 1.1\%). $^\ddagger$Average of the wealths of ours (logistic) and of the
+score fitted in advance. $^*$For the exact posterior; the one-step update is
+covered by Proposition~\ref{prop:approx}.}
 \label{tab:llm}
 \small
 \setlength{\tabcolsep}{4pt}
@@ -1422,7 +1416,7 @@ centre of the prior of the online update, so that the monitor starts as fast as
 the pretrained score and corrects it where the guess is wrong; the average of
 the two wealths in Section~\ref{sec:exp-llm} is a cruder version of this.
 
-Once the simulator is run under the action taken, the design may gather evidence where it accumulates fastest: in the audit this saves every score, ours and the concurrent ones, 8\% to 61\% of the queries, whereas without the conditioning the concurrent methods lose validity. Other anytime-valid methods for adaptively collected data, and sequential tests that bet with a learned predictor, are discussed in Section~S10 of the Supplement; none of them uses a simulator as the null. The product of one-step predictives behind
+Once the simulator is run under the action taken, the design may gather evidence where it accumulates fastest: in the audit this saves every score, ours and the concurrent ones, 8\% to 61\% of the queries, whereas without the conditioning the concurrent methods lose validity. Other anytime-valid methods for adaptively collected data, and sequential tests that bet with a learned predictor \citep{lheritier2018sequential,pandeva2024deep,pandeva2024evaluating}, are discussed in Section~S10 of the Supplement; none of them uses a simulator as the null. The product of one-step predictives behind
 Section~\ref{sec:predictive} has classical forms in prequential analysis,
 minimum description length and sequential Monte Carlo (Supplement,
 Section~S5); prequential posteriors \citep{sinharoy2026prequential} use
@@ -1453,11 +1447,7 @@ features, whereas our experiments standardise polynomial features without
 bounding them and clip only the score; the guarantees apply exactly once the
 features are clipped. Finally, the experiments are low-dimensional;
 high-dimensional simulators call for learned feature maps and structured
-posterior approximations. High-energy physics is a natural target, since
-searches for new physics already compare collision data with large samples
-from the Standard Model simulator using learned classifiers
-\citep{dagnolo2019learning}, and the Monte Carlo e-process would make such
-comparisons anytime-valid as data accumulate.
+posterior approximations.
 
 \bigskip
 \begin{center}
