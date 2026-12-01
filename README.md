@@ -1,8 +1,5 @@
-# JASA submission
-
-*Betting against the simulator: Monte Carlo e-processes under adaptive actions*
-— Journal of the American Statistical Association, Theory and Methods.
-
+# *Betting against the simulator: Monte Carlo e-processes under adaptive actions*
+ 
 | file | upload as |
 |---|---|
 | `manuscript_blinded.pdf` | Manuscript – anonymous |
